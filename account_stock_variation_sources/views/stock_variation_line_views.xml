@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="stock_variation_line_view_list" model="ir.ui.view">
+        <field name="name">stock.variation.line.list</field>
+        <field name="model">stock.variation.line</field>
+        <field name="arch" type="xml">
+            <list create="false" edit="false" delete="false" decoration-danger="cause == 'unexplained' and amount != 0" decoration-muted="not has_impact">
+                <field name="currency_id" column_invisible="True"/>
+                <field name="document_currency_id" column_invisible="True"/>
+                <field name="has_impact" column_invisible="True"/>
+                <field name="date" optional="show"/>
+                <field name="cause" optional="hide"/>
+                <field name="kind" optional="show"/>
+                <field name="origin_name" optional="show"/>
+                <field name="description" optional="show"/>
+                <field name="product_id" optional="show"/>
+                <field name="quantity" optional="hide"/>
+                <field name="partner_id" optional="hide"/>
+                <field name="picking_id" optional="hide"/>
+                <field name="account_move_id" optional="hide"/>
+                <field name="warehouse_id" optional="hide"/>
+                <field name="location_id" optional="hide"/>
+                <field name="location_dest_id" optional="hide"/>
+                <field name="categ_id" optional="hide"/>
+                <field name="account_id" optional="hide"/>
+                <field name="amount_currency" optional="hide" invisible="not document_currency_id"/>
+                <field name="group_amount" optional="hide"/>
+                <field name="amount" sum="Total"/>
+                <button name="action_open_source" type="object" title="Open source document"
+                        class="btn-link" icon="open_in_new" invisible="kind == 'check'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="stock_variation_line_view_pivot" model="ir.ui.view">
+        <field name="name">stock.variation.line.pivot</field>
+        <field name="model">stock.variation.line</field>
+        <field name="arch" type="xml">
+            <pivot string="Stock Variation Sources">
+                <field name="cause" type="row"/>
+                <field name="account_id" type="col"/>
+                <field name="amount" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="stock_variation_line_view_graph" model="ir.ui.view">
+        <field name="name">stock.variation.line.graph</field>
+        <field name="model">stock.variation.line</field>
+        <field name="arch" type="xml">
+            <graph string="Stock Variation Sources" type="bar">
+                <field name="cause"/>
+                <field name="amount" type="measure"/>
+            </graph>
+        </field>
+    </record>
+
+    <record id="stock_variation_line_view_search" model="ir.ui.view">
+        <field name="name">stock.variation.line.search</field>
+        <field name="model">stock.variation.line</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="product_id"/>
+                <field name="origin_name"/>
+                <field name="partner_id"/>
+                <field name="picking_id"/>
+                <field name="account_move_id"/>
+                <field name="cause"/>
+                <field name="account_id"/>
+                <field name="warehouse_id"/>
+                <field name="location_id"/>
+                <field name="location_dest_id"/>
+                <field name="categ_id"/>
+                <filter name="has_impact" string="With impact" domain="[('has_impact', '=', True)]"/>
+                <separator/>
+                <filter name="stock_moves" string="Stock moves" domain="[('kind', '=', 'stock_move')]"/>
+                <filter name="journal_items" string="Journal items" domain="[('kind', '=', 'journal_item')]"/>
+                <filter name="accruals" string="Accrued, not posted" domain="[('kind', '=', 'accrual_pending')]"/>
+                <separator/>
+                <filter name="date" date="date"/>
+                <group>
+                    <filter name="group_cause" string="Cause" context="{'group_by': 'cause'}"/>
+                    <filter name="group_product" string="Product" context="{'group_by': 'product_id'}"/>
+                    <filter name="group_origin" string="Origin" context="{'group_by': 'origin_name'}"/>
+                    <filter name="group_kind" string="Source Type" context="{'group_by': 'kind'}"/>
+                    <filter name="group_account" string="Valuation Account" context="{'group_by': 'account_id'}"/>
+                    <filter name="group_categ" string="Product Category" context="{'group_by': 'categ_id'}"/>
+                    <filter name="group_warehouse" string="Warehouse" context="{'group_by': 'warehouse_id'}"/>
+                    <filter name="group_location" string="To Location" context="{'group_by': 'location_dest_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_stock_variation_line" model="ir.actions.act_window">
+        <field name="name">Stock Variation Sources</field>
+        <field name="res_model">stock.variation.line</field>
+        <field name="view_mode">list,pivot,graph</field>
+        <field name="search_view_id" ref="stock_variation_line_view_search"/>
+        <field name="context">{'search_default_has_impact': 1, 'search_default_group_cause': 1, 'search_default_group_product': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">The Stock Variation is fully explained.</p>
+            <p>Every receipt, delivery and adjustment since the last stock closing is matched by its bill, invoice or accrual.</p>
+        </field>
+    </record>
+</odoo>

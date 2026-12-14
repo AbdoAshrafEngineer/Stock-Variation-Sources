@@ -1,0 +1,415 @@
+<section class="container py-5" style="max-width: 1120px;">
+
+    <!-- ================================================================ HERO -->
+    <div class="row align-items-center g-4 mb-5">
+        <div class="col-lg-5">
+            <span class="badge rounded-pill px-3 py-2 mb-3" style="background-color:#e9f5f5; color:#017E84; font-size:13px;">Free · Odoo 20 · Community · Odoo Mates · Enterprise</span>
+            <h1 class="fw-bold mb-3" style="color:#2b2b2b; font-size:40px; line-height:1.15;">Stock Variation Sources</h1>
+            <p class="lead mb-3" style="color:#555;">Your stock is worth one amount, your books say another.
+                Odoo shows the gap as <b>Accruals</b> and <b>Stock Variation</b>, but not the documents behind them.</p>
+            <p class="mb-4" style="color:#555;">This add-on makes both sections clickable. One click, and you see exactly which
+                receipts, bills, counts, cost changes or entries caused the difference.</p>
+            <div class="d-flex flex-wrap gap-2">
+                <span class="badge text-bg-light border px-3 py-2">No configuration</span>
+                <span class="badge text-bg-light border px-3 py-2">Ties to the cent</span>
+                <span class="badge text-bg-light border px-3 py-2">Read-only, safe</span>
+                <span class="badge text-bg-light border px-3 py-2">English &amp; Arabic</span>
+            </div>
+        </div>
+        <div class="col-lg-7">
+            <img src="screen_report.jpg" class="img-fluid rounded-3 shadow border" alt="Inventory Valuation report with clickable Accruals and Stock Variation lines"/>
+        </div>
+    </div>
+
+    <!-- ================================================================ BEFORE / AFTER -->
+    <div class="row g-4 mb-5">
+        <div class="col-md-6">
+            <div class="h-100 p-4 rounded-3" style="background-color:#fbf3f3; border:1px solid #f1dede;">
+                <h5 class="fw-bold mb-3" style="color:#a94442;">Without it</h5>
+                <ul class="mb-0" style="color:#555;">
+                    <li>One total per account, no documents behind it</li>
+                    <li>Hours exporting stock moves and journal items to Excel</li>
+                    <li>Closing entries posted without knowing what they fix</li>
+                    <li>Auditors ask "where does this number come from?"</li>
+                </ul>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="h-100 p-4 rounded-3" style="background-color:#eef8f8; border:1px solid #cfeaea;">
+                <h5 class="fw-bold mb-3" style="color:#017E84;">With it</h5>
+                <ul class="mb-0" style="color:#555;">
+                    <li>Click an <b>Accruals</b> line → the order lines behind it</li>
+                    <li>Click <b>Stock Variation</b> → its sources, grouped by cause</li>
+                    <li>Every row opens its transfer, bill, invoice or journal entry</li>
+                    <li>Fix mistakes <b>before</b> you post the closing</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================================================================ THE BIG PICTURE -->
+    <h2 class="fw-bold text-center mb-2" style="color:#2b2b2b;">The big picture</h2>
+    <p class="text-center mb-4" style="color:#777;">Accounting › Review › Inventory Valuation splits the gap between stock and books into two parts.</p>
+    <div class="row g-3 align-items-stretch mb-3 text-center">
+        <div class="col-md-3">
+            <div class="h-100 p-3 rounded-3 border bg-white">
+                <div class="small text-uppercase fw-bold mb-1" style="color:#999;">Inventory</div>
+                <div class="fw-bold" style="font-size:20px; color:#2b2b2b;">Ending Stock</div>
+                <div class="small" style="color:#666;">Value of the goods on hand, from stock moves</div>
+            </div>
+        </div>
+        <div class="col-md-1 d-flex align-items-center justify-content-center fw-bold" style="font-size:28px; color:#aaa;">−</div>
+        <div class="col-md-3">
+            <div class="h-100 p-3 rounded-3 border bg-white">
+                <div class="small text-uppercase fw-bold mb-1" style="color:#999;">Books</div>
+                <div class="fw-bold" style="font-size:20px; color:#2b2b2b;">Initial Balance</div>
+                <div class="small" style="color:#666;">Balance of the stock account, from journal items</div>
+            </div>
+        </div>
+        <div class="col-md-1 d-flex align-items-center justify-content-center fw-bold" style="font-size:28px; color:#aaa;">=</div>
+        <div class="col-md-4">
+            <div class="h-100 p-3 rounded-3 text-white" style="background: linear-gradient(135deg, #714B67 0%, #017E84 100%);">
+                <div class="small text-uppercase fw-bold mb-1" style="opacity:.8;">The gap</div>
+                <div class="fw-bold" style="font-size:20px;">Accruals + Stock Variation</div>
+                <div class="small" style="opacity:.9;">Both now clickable</div>
+            </div>
+        </div>
+    </div>
+    <div class="row g-4 mb-5">
+        <div class="col-md-6">
+            <div class="h-100 p-4 rounded-3 border-start border-4 bg-white shadow-sm" style="border-color:#714B67 !important;">
+                <h5 class="fw-bold" style="color:#714B67;">① Accruals — open orders</h5>
+                <p class="small mb-0" style="color:#555;">Orders where the goods and the bill or invoice don't match <i>yet</i>.
+                    Standard Odoo computes them; the add-on only lets you open the order lines behind each type.</p>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="h-100 p-4 rounded-3 border-start border-4 bg-white shadow-sm" style="border-color:#017E84 !important;">
+                <h5 class="fw-bold" style="color:#017E84;">② Stock Variation — everything else</h5>
+                <p class="small mb-0" style="color:#555;">What no open order explains: counts, scrap, cost changes, manual entries, returns, price
+                    differences… The add-on lists every source, grouped by cause.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================================================================ ACCRUALS -->
+    <h2 class="fw-bold text-center mb-4" style="color:#2b2b2b;">① Accruals: click a type, see its orders</h2>
+    <div class="row g-4 align-items-center mb-4">
+        <div class="col-lg-6">
+            <div class="table-responsive">
+                <table class="table align-middle small mb-0">
+                    <thead style="background-color:#f6f2f5;">
+                        <tr><th>Accrual line</th><th>Meaning</th><th>Opens</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td class="fw-bold">Bills to Receive</td><td>Received, not billed yet</td><td>Purchase order lines</td></tr>
+                        <tr><td class="fw-bold">Billed Not Received</td><td>Billed before the goods arrived</td><td>Purchase order lines</td></tr>
+                        <tr><td class="fw-bold">Invoices to be Issued</td><td>Delivered, not invoiced yet</td><td>Sales order lines</td></tr>
+                        <tr><td class="fw-bold">Invoiced Not Delivered</td><td>Invoiced before delivery</td><td>Sales order lines</td></tr>
+                        <tr><td class="fw-bold">Inventory Valuation</td><td>The stock part of the lines above</td><td>Deducted before the variation</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <img src="screen_accrual_lines.jpg" class="img-fluid rounded-3 shadow border" alt="Bills to Receive opens its purchase order lines"/>
+            <p class="small text-center mt-2 mb-0" style="color:#777;">Bills to Receive → the two receipts still waiting for their bills</p>
+        </div>
+    </div>
+    <div class="row g-4 align-items-center mb-5">
+        <div class="col-lg-6 order-lg-2">
+            <h5 class="fw-bold mb-2" style="color:#2b2b2b;">Why open orders never reach the Stock Variation</h5>
+            <p class="small" style="color:#555;">Each receipt or delivery is matched by its bill, its invoice or its accrual. The add-on groups
+                them by order line, so they add up to <b>0.00</b> and are hidden. Remove the <i>With impact</i> filter to see them.</p>
+            <table class="table table-sm small mb-0">
+                <tbody>
+                    <tr><td>Receipt WH/IN/00005</td><td class="text-end">+1,000.00</td></tr>
+                    <tr><td>Accrual of P00005 (not billed yet)</td><td class="text-end">−1,000.00</td></tr>
+                    <tr class="fw-bold"><td>Impact on Stock Variation</td><td class="text-end" style="color:#017E84;">0.00</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="col-lg-6 order-lg-1">
+            <img src="screen_accrual_offset.jpg" class="img-fluid rounded-3 shadow border" alt="Receipts and deliveries cancel their accruals"/>
+        </div>
+    </div>
+
+    <!-- ================================================================ STOCK VARIATION -->
+    <h2 class="fw-bold text-center mb-2" style="color:#2b2b2b;">② Stock Variation: click it, see its causes</h2>
+    <p class="text-center mb-4" style="color:#777;">Or click one account under it to see only that account.</p>
+    <div class="row g-4 mb-4 text-center">
+        <div class="col-md-4">
+            <div class="h-100 p-4 rounded-3 border bg-white">
+                <div class="mx-auto mb-3 rounded-circle d-flex align-items-center justify-content-center fw-bold text-white" style="width:44px; height:44px; background-color:#017E84;">1</div>
+                <h6 class="fw-bold">Since the last closing</h6>
+                <p class="small mb-0" style="color:#666;">It reads exactly the period the variation covers: from the last posted stock closing to the report date.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="h-100 p-4 rounded-3 border bg-white">
+                <div class="mx-auto mb-3 rounded-circle d-flex align-items-center justify-content-center fw-bold text-white" style="width:44px; height:44px; background-color:#017E84;">2</div>
+                <h6 class="fw-bold">Matched by origin</h6>
+                <p class="small mb-0" style="color:#666;">Stock moves, journal items and accruals of the same order line or move net out. Only real differences stay.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="h-100 p-4 rounded-3 border bg-white">
+                <div class="mx-auto mb-3 rounded-circle d-flex align-items-center justify-content-center fw-bold text-white" style="width:44px; height:44px; background-color:#017E84;">3</div>
+                <h6 class="fw-bold">Checked against the report</h6>
+                <p class="small mb-0" style="color:#666;">An <b>Unexplained</b> line compares the causes with the report's own figure. It stays at 0.00.</p>
+            </div>
+        </div>
+    </div>
+    <div class="row g-4 mb-5">
+        <div class="col-lg-6">
+            <img src="screen_causes.jpg" class="img-fluid rounded-3 shadow border" alt="Causes of the Stock Variation"/>
+            <p class="small text-center mt-2 mb-0" style="color:#777;">$ 310 explained by four causes, Unexplained 0.00</p>
+        </div>
+        <div class="col-lg-6">
+            <img src="screen_details.jpg" class="img-fluid rounded-3 shadow border" alt="The documents behind each cause"/>
+            <p class="small text-center mt-2 mb-0" style="color:#777;">Open a cause to see each document</p>
+        </div>
+    </div>
+
+    <!-- ================================================================ WORKED EXAMPLE -->
+    <div class="p-4 p-lg-5 rounded-3 mb-5" style="background-color:#f7f4f6;">
+        <h3 class="fw-bold mb-1" style="color:#2b2b2b;">A worked example</h3>
+        <p class="small mb-4" style="color:#777;">Gulf Steel &amp; Glass Co., perpetual valuation, last stock closing on 30 November.</p>
+        <div class="row g-4">
+            <div class="col-md-6">
+                <h6 class="fw-bold" style="color:#714B67;">Accruals: open orders</h6>
+                <table class="table table-sm small bg-white mb-0">
+                    <tbody>
+                        <tr><td>Bills to Receive</td><td>P00005, P00007</td></tr>
+                        <tr><td>Billed Not Received</td><td>P00006</td></tr>
+                        <tr><td>Invoices to be Issued</td><td>S00003</td></tr>
+                        <tr><td>Invoiced Not Delivered</td><td>S00004</td></tr>
+                        <tr class="fw-bold"><td>Stock part</td><td>$ 660.00</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="col-md-6">
+                <h6 class="fw-bold" style="color:#017E84;">Stock Variation: $ 310.00</h6>
+                <table class="table table-sm small bg-white mb-0">
+                    <tbody>
+                        <tr><td>Count on Dec 6: 3 glass panels missing</td><td class="text-end">−120.00</td></tr>
+                        <tr><td>Scrap on Dec 8: 2 panels</td><td class="text-end">−80.00</td></tr>
+                        <tr><td>Steel standard cost 100 → 105 on stock held at the closing</td><td class="text-end">+200.00</td></tr>
+                        <tr><td>Steel received at PO price 102, valued at standard 105</td><td class="text-end">+60.00</td></tr>
+                        <tr><td>Manual write-down posted to the stock account</td><td class="text-end">+250.00</td></tr>
+                        <tr class="fw-bold"><td>Unexplained</td><td class="text-end" style="color:#017E84;">0.00</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================================================================ CAUSES -->
+    <h2 class="fw-bold text-center mb-4" style="color:#2b2b2b;">Every cause, in plain words</h2>
+    <div class="table-responsive mb-5">
+        <table class="table align-middle small">
+            <thead style="background-color:#f6f2f5;">
+                <tr><th style="width:22%;">Cause</th><th style="width:38%;">What happened</th><th style="width:22%;">Source shown</th><th>What to do</th></tr>
+            </thead>
+            <tbody>
+                <tr><td class="fw-bold">Inventory adjustment</td><td>A count changed the quantity on hand</td><td>Stock move</td><td>Confirm the count</td></tr>
+                <tr><td class="fw-bold">Scrap</td><td>Goods were scrapped</td><td>Scrap move</td><td>Check reason and approval</td></tr>
+                <tr><td class="fw-bold">Cost revaluation</td><td>A product cost changed, or Odoo re-valued the stock (standard price update, AVCO / FIFO re-computation)</td><td>Product, cost change</td><td>Expected after a cost update</td></tr>
+                <tr><td class="fw-bold">Price / cost difference</td><td>The bill or invoice value differs from the stock value of the same order line</td><td>Move + bill or invoice</td><td>Review vendor price or product cost</td></tr>
+                <tr><td class="fw-bold">Received, not billed</td><td>Received, and the bill is missing or differs from what the accrual expected</td><td>Receipt + accrual</td><td>Create or correct the bill</td></tr>
+                <tr><td class="fw-bold">Delivered, not invoiced</td><td>Delivered, and the invoice is missing or differs from the accrual</td><td>Delivery + accrual</td><td>Create or correct the invoice</td></tr>
+                <tr><td class="fw-bold">Billed, not received</td><td>A bill hit the stock account before any receipt</td><td>Bill line</td><td>Validate the receipt</td></tr>
+                <tr><td class="fw-bold">Invoiced, not delivered</td><td>Cost of goods booked before the delivery</td><td>Invoice line</td><td>Validate the delivery</td></tr>
+                <tr><td class="fw-bold">Receipts / Deliveries (periodic)</td><td>Periodic valuation: every valued move shows until the next closing</td><td>Stock moves</td><td>Normal; the closing books them</td></tr>
+                <tr><td class="fw-bold">Returns</td><td>Customer or vendor returns</td><td>Return move</td><td>Check the credit note</td></tr>
+                <tr><td class="fw-bold">Landed costs</td><td>Freight, duties… added to stock value</td><td>Landed cost entry</td><td>Check allocation</td></tr>
+                <tr><td class="fw-bold">Manufacturing / WIP</td><td>Components consumed, finished goods produced</td><td>Production moves</td><td>Check the MO costs</td></tr>
+                <tr><td class="fw-bold">Inter-company / transit</td><td>Goods in transit or between companies</td><td>Transit move</td><td>Check the matching receipt</td></tr>
+                <tr><td class="fw-bold">Dropship</td><td>Bill or invoice of goods that never entered stock</td><td>Order line</td><td>Check the accounts used</td></tr>
+                <tr><td class="fw-bold">Stock move without order</td><td>A receipt or delivery made without a purchase or sales order</td><td>Stock move</td><td>Ask who moved it and why</td></tr>
+                <tr><td class="fw-bold">Manual journal entry</td><td>Someone posted directly to the stock account</td><td>Journal item</td><td>Ask why; usually avoid</td></tr>
+                <tr><td class="fw-bold">Currency &amp; rounding</td><td>Exchange difference, or a cent of rounding</td><td>Journal item</td><td>Usually nothing</td></tr>
+                <tr><td class="fw-bold">Prior-period catch-up</td><td>Something from before the last closing settled now</td><td>Bill, accrual, opening line</td><td>Usually nothing</td></tr>
+                <tr><td class="fw-bold">Unexplained</td><td>Check line: report minus all causes</td><td>—</td><td>Should be 0.00</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ================================================================ EDGE CASES -->
+    <h2 class="fw-bold text-center mb-2" style="color:#2b2b2b;">Edge cases, explained</h2>
+    <p class="text-center mb-4" style="color:#777;">The situations that usually take an afternoon to understand.</p>
+    <div class="row g-4 mb-5">
+        <div class="col-md-6 col-lg-4">
+            <div class="h-100 p-4 rounded-3 border bg-white">
+                <h6 class="fw-bold" style="color:#714B67;">Not zero right after closing</h6>
+                <p class="small mb-0" style="color:#666;">The closing posts accruals that reverse the next day. Until the reversal is posted, the report deducts them twice. Shown as <b>Prior-period catch-up</b>.</p>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="h-100 p-4 rounded-3 border bg-white">
+                <h6 class="fw-bold" style="color:#714B67;">Cost changed after the closing</h6>
+                <p class="small mb-0" style="color:#666;">Odoo re-values the stock held at the closing at the new cost. For standard cost products the add-on shows it as <b>Cost revaluation</b>, with old and new cost.</p>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="h-100 p-4 rounded-3 border bg-white">
+                <h6 class="fw-bold" style="color:#714B67;">Back-dated moves and bills</h6>
+                <p class="small mb-0" style="color:#666;">A move dated before the closing, or a bill that re-values an old receipt, lands in one <b>opening difference</b> line per account.</p>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="h-100 p-4 rounded-3 border bg-white">
+                <h6 class="fw-bold" style="color:#714B67;">Standard cost vs PO price</h6>
+                <p class="small mb-0" style="color:#666;">Received at the PO price, valued at standard cost: the accrual covers the PO price, the rest is a <b>Cost revaluation</b> of the product.</p>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="h-100 p-4 rounded-3 border bg-white">
+                <h6 class="fw-bold" style="color:#714B67;">Loss location with its own account</h6>
+                <p class="small mb-0" style="color:#666;">Periodic valuation: adjustments also appear in the report's <b>Inventory Loss</b> section. The add-on shows the reclassification next to the move.</p>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="h-100 p-4 rounded-3 border bg-white">
+                <h6 class="fw-bold" style="color:#714B67;">AVCO and the bill price</h6>
+                <p class="small mb-0" style="color:#666;">With average cost, a bill at another price updates the receipt's value. Receipt and bill still net out; only a real gap remains.</p>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="h-100 p-4 rounded-3 border bg-white">
+                <h6 class="fw-bold" style="color:#714B67;">No closing yet</h6>
+                <p class="small mb-0" style="color:#666;">Without a posted stock closing, the add-on reads the whole history. It still reconciles; it just has more lines.</p>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="h-100 p-4 rounded-3 border bg-white">
+                <h6 class="fw-bold" style="color:#714B67;">Several stock accounts</h6>
+                <p class="small mb-0" style="color:#666;">Each product category can have its own account. Click an account line, or filter and pivot by account.</p>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <div class="h-100 p-4 rounded-3 border bg-white">
+                <h6 class="fw-bold" style="color:#714B67;">Several companies</h6>
+                <p class="small mb-0" style="color:#666;">Like the report, the analysis is for the current company. Users only see the companies they can access.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================================================================ SCENARIOS -->
+    <h2 class="fw-bold text-center mb-4" style="color:#2b2b2b;">Where it helps</h2>
+    <div class="row g-4 mb-4">
+        <div class="col-md-6 col-lg-3">
+            <div class="h-100 p-4 rounded-3 text-white" style="background-color:#714B67;">
+                <h6 class="fw-bold">Month-end closing</h6>
+                <p class="small mb-0" style="opacity:.9;">Review, fix, then click <i>Generate Entries</i>. Correct the count, reverse the stray entry, bill the open receipt.</p>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="h-100 p-4 rounded-3 text-white" style="background-color:#017E84;">
+                <h6 class="fw-bold">External audit</h6>
+                <p class="small mb-0" style="opacity:.9;">A breakdown that ties to the ledger. Export the list or the pivot; auditors can open any document.</p>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="h-100 p-4 rounded-3 text-white" style="background-color:#5a3a52;">
+                <h6 class="fw-bold">Finding errors</h6>
+                <p class="small mb-0" style="opacity:.9;">Manual entries on the stock account, unrecorded counts, scrap and wrong costs show up in seconds.</p>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="h-100 p-4 rounded-3 text-white" style="background-color:#3d6f73;">
+                <h6 class="fw-bold">Any setup</h6>
+                <p class="small mb-0" style="opacity:.9;">Periodic or perpetual, Anglo-Saxon or Continental, standard, AVCO or FIFO.</p>
+            </div>
+        </div>
+    </div>
+    <div class="row g-4 mb-5">
+        <div class="col-md-7">
+            <img src="screen_source.jpg" class="img-fluid rounded-3 shadow border" alt="A manual journal entry found on the stock account"/>
+            <p class="small text-center mt-2 mb-0" style="color:#777;">One account line → a manual write-down, one click from its entry</p>
+        </div>
+        <div class="col-md-5">
+            <img src="screen_pivot.jpg" class="img-fluid rounded-3 shadow border" alt="Pivot by cause and product"/>
+            <p class="small text-center mt-2 mb-0" style="color:#777;">Pivot by cause, product or account; download to Excel</p>
+        </div>
+    </div>
+
+    <!-- ================================================================ ARABIC -->
+    <div class="p-4 p-lg-5 rounded-3 mb-5" dir="rtl" style="background-color:#f7f4f6; text-align:right;">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+                <h3 class="fw-bold mb-3" style="color:#2b2b2b;">اعرف مصدر كل فرق بين المخزون والدفاتر</h3>
+                <p style="color:#555;">يقسم تقرير تقييم المخزون الفرق إلى جزأين: <b>المستحقات</b> و<b>تغيّر المخزون</b>. هذه الإضافة تجعل الجزأين قابلين للنقر:</p>
+                <ul style="color:#555;">
+                    <li><b>المستحقات:</b> انقر على النوع (فواتير مستحقة القبض، فواتير للإصدار…) لترى سطور أوامر الشراء أو البيع خلفه</li>
+                    <li><b>تغيّر المخزون:</b> انقر لترى كل المصادر مجمعة حسب السبب: تسويات الجرد، التالف، إعادة تقييم التكلفة، القيود اليدوية وغيرها</li>
+                    <li>الاستلام وفاتورته أو المستحق المقابل يلغي بعضها بعضاً، فلا يظهر إلا الفرق الحقيقي</li>
+                    <li>المجموع يطابق التقرير دائماً، وسطر «غير مُفسَّر» يبقى صفراً</li>
+                    <li>للقراءة فقط، يعمل على Community وOdoo Mates وEnterprise، مع ترجمة عربية كاملة</li>
+                </ul>
+            </div>
+            <div class="col-lg-6">
+                <img src="screen_report_ar.jpg" class="img-fluid rounded-3 shadow border mb-3" alt="تقرير تقييم المخزون بالعربية"/>
+                <img src="screen_arabic.jpg" class="img-fluid rounded-3 shadow border" alt="مصادر تغيّر المخزون بالعربية"/>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================================================================ COMPATIBILITY & TECHNICAL -->
+    <h2 class="fw-bold text-center mb-4" style="color:#2b2b2b;">Compatibility &amp; technical notes</h2>
+    <div class="table-responsive mb-3">
+        <table class="table table-bordered text-center small align-middle">
+            <thead style="background-color:#f6f2f5;">
+                <tr><th>Odoo 20 Community</th><th>Community + Odoo Mates</th><th>Enterprise</th><th>Periodic &amp; Perpetual</th><th>Standard · AVCO · FIFO</th></tr>
+            </thead>
+            <tbody>
+                <tr style="color:#017E84;" class="fw-bold"><td>✓</td><td>✓</td><td>✓*</td><td>✓</td><td>✓</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="row g-4 mb-5 small" style="color:#555;">
+        <div class="col-md-6">
+            <ul class="mb-0">
+                <li>Depends only on <code>stock_account</code>; nothing to configure</li>
+                <li>Read-only: never posts, changes or deletes an entry; valuation and accrual logic stay standard</li>
+                <li>Uses the report's own figure as the reference, so it always ties</li>
+                <li>Tens of thousands of stock moves in seconds; list, pivot and graph views</li>
+            </ul>
+        </div>
+        <div class="col-md-6">
+            <ul class="mb-0">
+                <li>Access: accounting read-only users (auditors), accountants and inventory managers</li>
+                <li>On plain Community the report opens at <code>/odoo/stock-valuation-closing</code>; Odoo Mates and Enterprise add it to the Review menu</li>
+                <li>Unit tests and a browser test included; Arabic translation included</li>
+                <li>* Tested on Community and Community + Odoo Mates; Enterprise uses the same core report</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ================================================================ FAQ -->
+    <h2 class="fw-bold text-center mb-4" style="color:#2b2b2b;">FAQ</h2>
+    <div class="row g-4 mb-5">
+        <div class="col-md-6">
+            <h6 class="fw-bold">Does it change my accounting?</h6>
+            <p class="small" style="color:#666;">No. It only reads stock moves, journal items and the standard accrual computation.</p>
+            <h6 class="fw-bold">Why is a receipt not listed?</h6>
+            <p class="small" style="color:#666;">Its bill or accrual cancels it. Remove the <i>With impact</i> filter to see every source.</p>
+        </div>
+        <div class="col-md-6">
+            <h6 class="fw-bold">What if Unexplained is not 0.00?</h6>
+            <p class="small" style="color:#666;">Something outside the standard flows changed the report, for example another add-on. Contact us with the case.</p>
+            <h6 class="fw-bold">Which date does it use?</h6>
+            <p class="small" style="color:#666;">The report date you choose, from the last stock closing posted before it.</p>
+        </div>
+    </div>
+
+    <!-- ================================================================ CONTACT -->
+    <div class="text-center p-5 rounded-3 text-white" style="background: linear-gradient(135deg, #714B67 0%, #4a2f43 100%);">
+        <h3 class="fw-bold mb-2">Free and open source (LGPL-3)</h3>
+        <p class="mb-4" style="opacity:.9;">Need help with inventory valuation, month-end closing or a full Odoo implementation?</p>
+        <a href="https://edu-abdelrahman-ashraf.odoo.com" target="_blank" class="btn btn-light btn-lg px-4 fw-bold" style="color:#714B67;">Contact Abdelrahman Ashraf</a>
+        <p class="small mt-3 mb-0" style="opacity:.75;">Senior Odoo techno-functional consultant · Egypt &amp; GCC ·
+            <a href="https://github.com/AbdoAshrafEngineer/Stock-Variation-Sources" target="_blank" class="text-white">GitHub</a></p>
+    </div>
+
+</section>

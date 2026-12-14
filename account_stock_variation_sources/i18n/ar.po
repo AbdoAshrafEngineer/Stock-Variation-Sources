@@ -1,0 +1,446 @@
+# Arabic translation of account_stock_variation_sources
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 20:11+0000\n"
+"PO-Revision-Date: 2026-12-14 20:11+0000\n"
+"Last-Translator: \n"
+"Language: ar\n"
+"Language-Team: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#. module: account_stock_variation_sources
+msgid ""
+"\n"
+"Makes the Inventory Valuation report (Accounting > Review > Inventory Valuation)\n"
+"explain itself. Each Accruals line opens the order lines it comes from, and the\n"
+"Stock Variation line opens its sources, line by line:\n"
+"receipts not billed, deliveries not invoiced, price differences, inventory\n"
+"adjustments, scrap, cost revaluations, manual journal entries, returns,\n"
+"manufacturing, inter-company moves and prior-period items. The sum of the\n"
+"causes always ties to the variation shown, with an Unexplained check line.\n"
+"\n"
+"Works on Community, Community with Odoo Mates accounting, and Enterprise.\n"
+"Read-only: the valuation and accrual logic stay standard Odoo.\n"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/report/account_stock_valuation_report.py
+msgid "Accruals"
+msgstr "المستحقات"
+
+#. module: account_stock_variation_sources
+msgid "Accrued (not posted)"
+msgstr "مستحق (غير مرحّل)"
+
+#. module: account_stock_variation_sources
+msgid "Accrued, not posted"
+msgstr "مستحق، غير مرحّل"
+
+#. module: account_stock_variation_sources
+msgid "Amount in Currency"
+msgstr "المبلغ بعملة المستند"
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/report/account_stock_valuation_report.py
+msgid "Billed Not Received"
+msgstr "مفوترة ولم تُستلم"
+
+#. module: account_stock_variation_sources
+msgid "Billed, not received"
+msgstr "مفوتر، غير مستلم"
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/report/account_stock_valuation_report.py
+msgid "Bills to Receive"
+msgstr "فواتير مستحقة الاستلام"
+
+#. module: account_stock_variation_sources
+msgid "Cause"
+msgstr "السبب"
+
+#. module: account_stock_variation_sources
+msgid "Check line"
+msgstr "سطر التحقق"
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/models/stock_variation_run.py
+msgid "Check: Stock Variation of the report minus the sources above"
+msgstr "تحقق: تغيّر المخزون في التقرير ناقص المصادر أعلاه"
+
+#. module: account_stock_variation_sources
+msgid "Click the Accruals and Stock Variation lines of the Inventory Valuation report to see the orders and documents behind them, grouped by cause."
+msgstr "انقر على سطور المستحقات وتغيّر المخزون في تقرير تقييم المخزون لترى الأوامر والمستندات التي خلفها، مجمعة حسب السبب."
+
+#. module: account_stock_variation_sources
+msgid "Company"
+msgstr "الشركة"
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/models/stock_variation_run.py
+#, python-format
+msgid "Cost change of %(product)s from %(old)s to %(new)s on the stock held at the closing"
+msgstr "تغيّر تكلفة %(product)s من %(old)s إلى %(new)s على المخزون المحتفظ به عند الإقفال"
+
+#. module: account_stock_variation_sources
+msgid "Cost revaluation"
+msgstr "إعادة تقييم التكلفة"
+
+#. module: account_stock_variation_sources
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: account_stock_variation_sources
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: account_stock_variation_sources
+msgid "Currency"
+msgstr "العملة"
+
+#. module: account_stock_variation_sources
+msgid "Currency & rounding"
+msgstr "فروق العملة والتقريب"
+
+#. module: account_stock_variation_sources
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: account_stock_variation_sources
+msgid "Delivered, not invoiced"
+msgstr "مُسلَّم، غير مفوتر"
+
+#. module: account_stock_variation_sources
+msgid "Deliveries (periodic valuation)"
+msgstr "عمليات التسليم (تقييم دوري)"
+
+#. module: account_stock_variation_sources
+msgid "Description"
+msgstr "الوصف"
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/models/stock_variation_run.py
+#, python-format
+msgid "Difference left at the last stock closing (%s), or back-dated changes since"
+msgstr "فرق متبقٍ عند آخر إقفال للمخزون (%s)، أو تغييرات بأثر رجعي منذ ذلك الحين"
+
+#. module: account_stock_variation_sources
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: account_stock_variation_sources
+msgid "Document Currency"
+msgstr "عملة المستند"
+
+#. module: account_stock_variation_sources
+msgid "Dropship"
+msgstr "شحن مباشر"
+
+#. module: account_stock_variation_sources
+msgid "Effect of this source on the Stock Variation line: positive means the inventory is worth more than the books (stock account will be debited at closing)."
+msgstr "أثر هذا المصدر على سطر تغيّر المخزون: القيمة الموجبة تعني أن قيمة المخزون أعلى من الدفاتر (سيُجعل حساب المخزون مديناً عند الإقفال)."
+
+#. module: account_stock_variation_sources
+msgid "Empty means today."
+msgstr "فارغ يعني اليوم."
+
+#. module: account_stock_variation_sources
+msgid "Every receipt, delivery and adjustment since the last stock closing is matched by its bill, invoice or accrual."
+msgstr "كل عملية استلام وتسليم وتسوية منذ آخر إقفال للمخزون تقابلها فاتورة أو قيد مستحقات."
+
+#. module: account_stock_variation_sources
+msgid "Explained"
+msgstr "المُفسَّر"
+
+#. module: account_stock_variation_sources
+msgid "False when this source is fully offset by other sources of the same origin."
+msgstr "خطأ عندما يتم موازنة هذا المصدر بالكامل بمصادر أخرى من نفس الأصل."
+
+#. module: account_stock_variation_sources
+msgid "From"
+msgstr "من"
+
+#. module: account_stock_variation_sources
+msgid "Has Impact"
+msgstr "له أثر"
+
+#. module: account_stock_variation_sources
+msgid "ID"
+msgstr "المعرف"
+
+#. module: account_stock_variation_sources
+msgid "Inter-company / transit"
+msgstr "بين الشركات / عبور"
+
+#. module: account_stock_variation_sources
+msgid "Inventory adjustment"
+msgstr "تسوية المخزون"
+
+#. module: account_stock_variation_sources
+msgid "Inventory loss reclassification"
+msgstr "إعادة تصنيف خسائر المخزون"
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/report/account_stock_valuation_report.py
+msgid "Invoiced Not Delivered"
+msgstr "مفوترة ولم تُسلَّم"
+
+#. module: account_stock_variation_sources
+msgid "Invoiced, not delivered"
+msgstr "مفوتر، غير مُسلَّم"
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/report/account_stock_valuation_report.py
+msgid "Invoices to be Issued"
+msgstr "فواتير للإصدار"
+
+#. module: account_stock_variation_sources
+msgid "Journal Entry"
+msgstr "قيد اليومية"
+
+#. module: account_stock_variation_sources
+msgid "Journal Item"
+msgstr "عنصر اليومية"
+
+#. module: account_stock_variation_sources
+msgid "Journal item"
+msgstr "عنصر يومية"
+
+#. module: account_stock_variation_sources
+msgid "Journal items"
+msgstr "عناصر اليومية"
+
+#. module: account_stock_variation_sources
+msgid "Landed costs"
+msgstr "تكاليف الشحن والتخليص"
+
+#. module: account_stock_variation_sources
+msgid "Last Stock Closing"
+msgstr "آخر إقفال للمخزون"
+
+#. module: account_stock_variation_sources
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: account_stock_variation_sources
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: account_stock_variation_sources
+msgid "Line"
+msgstr "السطر"
+
+#. module: account_stock_variation_sources
+msgid "Manual journal entry"
+msgstr "قيد يومية يدوي"
+
+#. module: account_stock_variation_sources
+msgid "Manufacturing / WIP"
+msgstr "التصنيع / إنتاج تحت التشغيل"
+
+#. module: account_stock_variation_sources
+msgid "Net impact of all sources sharing the same origin (order line, stock move...). A receipt and its bill cancel each other: only the difference is a variation."
+msgstr "صافي أثر جميع المصادر ذات الأصل نفسه (سطر أمر، حركة مخزون...). عملية الاستلام وفاتورتها تلغي إحداهما الأخرى: الفرق فقط هو التغيّر."
+
+#. module: account_stock_variation_sources
+msgid "Net of Group"
+msgstr "صافي المجموعة"
+
+#. module: account_stock_variation_sources
+msgid "Open source document"
+msgstr "فتح المستند المصدر"
+
+#. module: account_stock_variation_sources
+msgid "Opening difference"
+msgstr "فرق افتتاحي"
+
+#. module: account_stock_variation_sources
+msgid "Origin"
+msgstr "الأصل"
+
+#. module: account_stock_variation_sources
+msgid "Origin Key"
+msgstr "مفتاح الأصل"
+
+#. module: account_stock_variation_sources
+msgid "Origin Model"
+msgstr "نموذج الأصل"
+
+#. module: account_stock_variation_sources
+msgid "Origin Record"
+msgstr "سجل الأصل"
+
+#. module: account_stock_variation_sources
+msgid "Partner"
+msgstr "الشريك"
+
+#. module: account_stock_variation_sources
+msgid "Price / cost difference"
+msgstr "فرق السعر / التكلفة"
+
+#. module: account_stock_variation_sources
+msgid "Prior-period catch-up"
+msgstr "تسويات فترة سابقة"
+
+#. module: account_stock_variation_sources
+msgid "Product"
+msgstr "المنتج"
+
+#. module: account_stock_variation_sources
+msgid "Product Category"
+msgstr "فئة المنتج"
+
+#. module: account_stock_variation_sources
+msgid "Quantity"
+msgstr "الكمية"
+
+#. module: account_stock_variation_sources
+msgid "Receipts (periodic valuation)"
+msgstr "عمليات الاستلام (تقييم دوري)"
+
+#. module: account_stock_variation_sources
+msgid "Received, not billed"
+msgstr "مستلم، غير مفوتر"
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/models/stock_variation_run.py
+#, python-format
+msgid "Reclassified to %s"
+msgstr "أعيد تصنيفه إلى %s"
+
+#. module: account_stock_variation_sources
+msgid "Report Date"
+msgstr "تاريخ التقرير"
+
+#. module: account_stock_variation_sources
+msgid "Returns"
+msgstr "المرتجعات"
+
+#. module: account_stock_variation_sources
+msgid "Run"
+msgstr "التشغيل"
+
+#. module: account_stock_variation_sources
+msgid "Scrap"
+msgstr "التالف"
+
+#. module: account_stock_variation_sources
+msgid "Since"
+msgstr "منذ"
+
+#. module: account_stock_variation_sources
+msgid "Source Type"
+msgstr "نوع المصدر"
+
+#. module: account_stock_variation_sources
+msgid "Stock Move"
+msgstr "حركة المخزون"
+
+#. module: account_stock_variation_sources
+msgid "Stock Valuation"
+msgstr "تقييم المخزون"
+
+#. module: account_stock_variation_sources
+msgid "Stock Variation (report)"
+msgstr "تغيّر المخزون (التقرير)"
+
+#. module: account_stock_variation_sources
+msgid "Stock Variation Analysis"
+msgstr "تحليل تغيّر المخزون"
+
+#. module: account_stock_variation_sources
+msgid "Stock Variation Source"
+msgstr "مصدر تغيّر المخزون"
+
+#. module: account_stock_variation_sources
+msgid "Stock Variation Sources"
+msgstr "مصادر تغيّر المخزون"
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/models/stock_variation_run.py
+#, python-format
+msgid "Stock Variation Sources — %(variation)s"
+msgstr "مصادر تغيّر المخزون — %(variation)s"
+
+#. module: account_stock_variation_sources
+msgid "Stock move"
+msgstr "حركة مخزون"
+
+#. module: account_stock_variation_sources
+msgid "Stock move without order"
+msgstr "حركة مخزون بدون أمر"
+
+#. module: account_stock_variation_sources
+msgid "Stock moves"
+msgstr "حركات المخزون"
+
+#. module: account_stock_variation_sources
+msgid "The Stock Variation is fully explained."
+msgstr "تم تفسير تغيّر المخزون بالكامل."
+
+#. module: account_stock_variation_sources
+msgid "To"
+msgstr "إلى"
+
+#. module: account_stock_variation_sources
+msgid "To Location"
+msgstr "إلى الموقع"
+
+#. module: account_stock_variation_sources
+msgid "Total"
+msgstr "الإجمالي"
+
+#. module: account_stock_variation_sources
+msgid "Transfer"
+msgstr "الشحنة"
+
+#. module: account_stock_variation_sources
+msgid "Unexplained"
+msgstr "غير مُفسَّر"
+
+#. module: account_stock_variation_sources
+msgid "Valuation Account"
+msgstr "حساب التقييم"
+
+#. module: account_stock_variation_sources
+msgid "Valuation recomputation"
+msgstr "إعادة احتساب التقييم"
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/models/stock_variation_run.py
+#, python-format
+msgid "Valuation recomputation of %s"
+msgstr "إعادة احتساب تقييم %s"
+
+#. module: account_stock_variation_sources
+msgid "Variation Account"
+msgstr "حساب التغيّر"
+
+#. module: account_stock_variation_sources
+msgid "Variation Impact"
+msgstr "أثر التغيّر"
+
+#. module: account_stock_variation_sources
+msgid "Warehouse"
+msgstr "المستودع"
+
+#. module: account_stock_variation_sources
+msgid "With impact"
+msgstr "ذات أثر"
+

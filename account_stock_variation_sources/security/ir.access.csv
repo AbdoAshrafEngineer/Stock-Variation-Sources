@@ -1,0 +1,7 @@
+id,name,model_id,group_id/id,operation,domain
+access_stock_variation_run_readonly,stock variation run auditors,stock.variation.run,account.group_account_readonly,cru,
+access_stock_variation_line_readonly,stock variation line auditors,stock.variation.line,account.group_account_readonly,cr,
+access_stock_variation_run_stock,stock variation run inventory managers,stock.variation.run,stock.group_stock_manager,cru,
+access_stock_variation_line_stock,stock variation line inventory managers,stock.variation.line,stock.group_stock_manager,cr,
+access_stock_variation_run_company,stock variation run multi-company,stock.variation.run,,crud,"[('company_id', 'in', company_ids)]"
+access_stock_variation_line_company,stock variation line multi-company,stock.variation.line,,crud,"[('company_id', 'in', company_ids)]"

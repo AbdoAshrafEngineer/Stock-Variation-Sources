@@ -1,0 +1,563 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* account_stock_variation_sources
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 20:11+0000\n"
+"PO-Revision-Date: 2026-12-14 20:11+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: account_stock_variation_sources
+#: model:ir.module.module,description:base.module_account_stock_variation_sources
+msgid ""
+"\n"
+"Makes the Inventory Valuation report (Accounting > Review > Inventory Valuation)\n"
+"explain itself. Each Accruals line opens the order lines it comes from, and the\n"
+"Stock Variation line opens its sources, line by line:\n"
+"receipts not billed, deliveries not invoiced, price differences, inventory\n"
+"adjustments, scrap, cost revaluations, manual journal entries, returns,\n"
+"manufacturing, inter-company moves and prior-period items. The sum of the\n"
+"causes always ties to the variation shown, with an Unexplained check line.\n"
+"\n"
+"Works on Community, Community with Odoo Mates accounting, and Enterprise.\n"
+"Read-only: the valuation and accrual logic stay standard Odoo.\n"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/report/account_stock_valuation_report.py:0
+msgid "Accruals"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__kind__accrual_pending
+msgid "Accrued (not posted)"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model_terms:ir.ui.view,arch_db:account_stock_variation_sources.stock_variation_line_view_search
+msgid "Accrued, not posted"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__amount_currency
+msgid "Amount in Currency"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/report/account_stock_valuation_report.py:0
+msgid "Billed Not Received"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__cause__billed_not_received
+msgid "Billed, not received"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/report/account_stock_valuation_report.py:0
+msgid "Bills to Receive"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__cause
+#: model_terms:ir.ui.view,arch_db:account_stock_variation_sources.stock_variation_line_view_search
+msgid "Cause"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__kind__check
+msgid "Check line"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/models/stock_variation_run.py:0
+msgid "Check: Stock Variation of the report minus the sources above"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.module.module,summary:base.module_account_stock_variation_sources
+msgid ""
+"Click the Accruals and Stock Variation lines of the Inventory Valuation "
+"report to see the orders and documents behind them, grouped by cause."
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__company_id
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_run__company_id
+msgid "Company"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/models/stock_variation_run.py:0
+msgid ""
+"Cost change of %(product)s from %(old)s to %(new)s on the stock held at the "
+"closing"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__cause__revaluation
+msgid "Cost revaluation"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__create_uid
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_run__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__create_date
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_run__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__currency_id
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_run__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__cause__currency
+msgid "Currency & rounding"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__date
+msgid "Date"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__cause__delivered_not_invoiced
+msgid "Delivered, not invoiced"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__cause__periodic_out
+msgid "Deliveries (periodic valuation)"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__description
+msgid "Description"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/models/stock_variation_run.py:0
+msgid ""
+"Difference left at the last stock closing (%s), or back-dated changes since"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_account_stock_valuation_report__display_name
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__display_name
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_run__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__document_currency_id
+msgid "Document Currency"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__cause__dropship
+msgid "Dropship"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,help:account_stock_variation_sources.field_stock_variation_line__amount
+msgid ""
+"Effect of this source on the Stock Variation line: positive means the "
+"inventory is worth more than the books (stock account will be debited at "
+"closing)."
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,help:account_stock_variation_sources.field_stock_variation_run__date
+msgid "Empty means today."
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model_terms:ir.actions.act_window,help:account_stock_variation_sources.action_stock_variation_line
+msgid ""
+"Every receipt, delivery and adjustment since the last stock closing is "
+"matched by its bill, invoice or accrual."
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_run__explained_amount
+msgid "Explained"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,help:account_stock_variation_sources.field_stock_variation_line__has_impact
+msgid ""
+"False when this source is fully offset by other sources of the same origin."
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__location_id
+msgid "From"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__has_impact
+msgid "Has Impact"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_account_stock_valuation_report__id
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__id
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_run__id
+msgid "ID"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__cause__intercompany
+msgid "Inter-company / transit"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__cause__adjustment
+msgid "Inventory adjustment"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__kind__reclassification
+msgid "Inventory loss reclassification"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/report/account_stock_valuation_report.py:0
+msgid "Invoiced Not Delivered"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__cause__invoiced_not_delivered
+msgid "Invoiced, not delivered"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/report/account_stock_valuation_report.py:0
+msgid "Invoices to be Issued"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__account_move_id
+msgid "Journal Entry"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__move_line_id
+msgid "Journal Item"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__kind__journal_item
+msgid "Journal item"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model_terms:ir.ui.view,arch_db:account_stock_variation_sources.stock_variation_line_view_search
+msgid "Journal items"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__cause__landed_cost
+msgid "Landed costs"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_run__last_closing_id
+msgid "Last Stock Closing"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__write_uid
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_run__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__write_date
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_run__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_run__line_ids
+msgid "Line"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__cause__manual
+msgid "Manual journal entry"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__cause__manufacturing
+msgid "Manufacturing / WIP"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,help:account_stock_variation_sources.field_stock_variation_line__group_amount
+msgid ""
+"Net impact of all sources sharing the same origin (order line, stock "
+"move...). A receipt and its bill cancel each other: only the difference is a"
+" variation."
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__group_amount
+msgid "Net of Group"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model_terms:ir.ui.view,arch_db:account_stock_variation_sources.stock_variation_line_view_list
+msgid "Open source document"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__kind__opening
+msgid "Opening difference"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__origin_name
+#: model_terms:ir.ui.view,arch_db:account_stock_variation_sources.stock_variation_line_view_search
+msgid "Origin"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__group_key
+msgid "Origin Key"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__origin_model
+msgid "Origin Model"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__origin_res_id
+msgid "Origin Record"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__partner_id
+msgid "Partner"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__cause__price_difference
+msgid "Price / cost difference"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__cause__prior_period
+msgid "Prior-period catch-up"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__product_id
+#: model_terms:ir.ui.view,arch_db:account_stock_variation_sources.stock_variation_line_view_search
+msgid "Product"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__categ_id
+#: model_terms:ir.ui.view,arch_db:account_stock_variation_sources.stock_variation_line_view_search
+msgid "Product Category"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__quantity
+msgid "Quantity"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__cause__periodic_in
+msgid "Receipts (periodic valuation)"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__cause__received_not_billed
+msgid "Received, not billed"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/models/stock_variation_run.py:0
+msgid "Reclassified to %s"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_run__date
+msgid "Report Date"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__cause__return
+msgid "Returns"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__run_id
+msgid "Run"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__cause__scrap
+msgid "Scrap"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_run__date_from
+msgid "Since"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__kind
+#: model_terms:ir.ui.view,arch_db:account_stock_variation_sources.stock_variation_line_view_search
+msgid "Source Type"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__stock_move_id
+msgid "Stock Move"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model,name:account_stock_variation_sources.model_account_stock_valuation_report
+msgid "Stock Valuation"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_run__variation_amount
+msgid "Stock Variation (report)"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model,name:account_stock_variation_sources.model_stock_variation_run
+msgid "Stock Variation Analysis"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model,name:account_stock_variation_sources.model_stock_variation_line
+msgid "Stock Variation Source"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.actions.act_window,name:account_stock_variation_sources.action_stock_variation_line
+#: model:ir.module.module,shortdesc:base.module_account_stock_variation_sources
+#: model_terms:ir.ui.view,arch_db:account_stock_variation_sources.stock_variation_line_view_graph
+#: model_terms:ir.ui.view,arch_db:account_stock_variation_sources.stock_variation_line_view_pivot
+msgid "Stock Variation Sources"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/models/stock_variation_run.py:0
+msgid "Stock Variation Sources — %(variation)s"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__kind__stock_move
+msgid "Stock move"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__cause__other_move
+msgid "Stock move without order"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model_terms:ir.ui.view,arch_db:account_stock_variation_sources.stock_variation_line_view_search
+msgid "Stock moves"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model_terms:ir.actions.act_window,help:account_stock_variation_sources.action_stock_variation_line
+msgid "The Stock Variation is fully explained."
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__location_dest_id
+msgid "To"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model_terms:ir.ui.view,arch_db:account_stock_variation_sources.stock_variation_line_view_search
+msgid "To Location"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model_terms:ir.ui.view,arch_db:account_stock_variation_sources.stock_variation_line_view_list
+msgid "Total"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__picking_id
+msgid "Transfer"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_run__unexplained_amount
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__cause__unexplained
+msgid "Unexplained"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__account_id
+#: model_terms:ir.ui.view,arch_db:account_stock_variation_sources.stock_variation_line_view_search
+msgid "Valuation Account"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields.selection,name:account_stock_variation_sources.selection__stock_variation_line__kind__revaluation
+msgid "Valuation recomputation"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/models/stock_variation_run.py:0
+msgid "Valuation recomputation of %s"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__variation_account_id
+msgid "Variation Account"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__amount
+msgid "Variation Impact"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model:ir.model.fields,field_description:account_stock_variation_sources.field_stock_variation_line__warehouse_id
+#: model_terms:ir.ui.view,arch_db:account_stock_variation_sources.stock_variation_line_view_search
+msgid "Warehouse"
+msgstr ""
+
+#. module: account_stock_variation_sources
+#: model_terms:ir.ui.view,arch_db:account_stock_variation_sources.stock_variation_line_view_search
+msgid "With impact"
+msgstr ""

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates>
+    <t t-inherit="account.StockValuationReport.StockVariation" t-inherit-mode="extension">
+        <xpath expr="//StockValuationReportLine" position="attributes">
+            <attribute name="onClickMethod">this.data.stock_variation.lines.length ? this.openVariationSources.bind(this) : undefined</attribute>
+            <attribute name="sublines">this.stockVariationSublines</attribute>
+        </xpath>
+    </t>
+
+    <t t-inherit="account.StockValuationReport.Accrual" t-inherit-mode="extension">
+        <xpath expr="//StockValuationReportLine" position="attributes">
+            <attribute name="sublines">this.accrualSublines</attribute>
+        </xpath>
+    </t>
+</templates>
