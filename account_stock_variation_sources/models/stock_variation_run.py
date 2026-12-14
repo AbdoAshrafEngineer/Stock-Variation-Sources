@@ -334,7 +334,7 @@ class _SourceBuilder:
             group = self._row(
                 kind='revaluation', amount=rest, group_key=key,
                 account=self.account_by_product_id[product.id], product_id=product.id,
-                categ_id=product.categ_id.id, description=self.env._("Valuation recomputation of %s", product.display_name),
+                categ_id=product.categ_id.id, description=self.env._("%s moved at an older cost, valued today at the current cost", product.display_name),
                 origin_model='product.product', origin_res_id=product.id, origin_name=product.display_name,
             )
             group['revalued'] = product.id in revalued_products or not from_instant
@@ -363,15 +363,24 @@ class _SourceBuilder:
         amls = self.env['account.move.line'].search(domain, order='date, id')
         accrual_moves, accrual_lines_by_move = self._get_accrual_moves(amls.move_id)
         landed_moves = self.env['account.move']
+        landed_stock_move = {}
         if 'stock.landed.cost' in self.env:
-            landed_moves = self.env['stock.landed.cost'].sudo().search(
-                [('account_move_id', 'in', amls.move_id.ids)]).account_move_id
+            # sudo: only reading which receipt a landed cost entry belongs to.
+            landed_costs = self.env['stock.landed.cost'].sudo().search([('account_move_id', 'in', amls.move_id.ids)])
+            landed_moves = landed_costs.account_move_id
+            for cost in landed_costs:
+                for adjustment in cost.valuation_adjustment_lines.filtered('move_id'):
+                    landed_stock_move.setdefault((cost.account_move_id.id, adjustment.product_id.id), adjustment.move_id)
         exchange_journal = self.company.currency_exchange_journal_id
 
         for aml in amls:
             entry = aml.move_id
             key, origin_model, origin_id, origin_name = self._origin_of_aml(aml)
             product = aml.product_id
+            stock_move = landed_stock_move.get((entry.id, product.id))
+            if stock_move and key.startswith('account.move.line,'):
+                # A landed cost belongs with the receipt it re-values: both change by the same amount.
+                key, origin_model, origin_id, origin_name = self._origin_of_move(stock_move)
             if entry in accrual_moves and key.startswith('account.move.line,'):
                 order_line = self._match_accrual_line(aml, accrual_lines_by_move.get(entry))
                 if order_line:
@@ -643,7 +652,10 @@ class _SourceBuilder:
         if 'opening' in kinds:
             return 'prior_period'
         if 'revaluation' in kinds:
-            return 'revaluation' if group.get('revalued') else 'unexplained'
+            if group.get('revalued'):
+                return 'revaluation'
+            # A cent left by the average cost rounding is not worth an investigation.
+            return 'currency' if abs(net) <= self.currency.rounding * 2 else 'unexplained'
         has_moves = 'stock_move' in kinds
         journal_types = group['journal_types']
         model = group['origin_model']
@@ -660,6 +672,8 @@ class _SourceBuilder:
                 return 'return'
             if group['periodic'] and not journal_types:
                 return 'periodic_in' if is_purchase else 'periodic_out'
+            if 'landed_cost' in journal_types:
+                return 'landed_cost'
             if journal_types - {'accrual'}:
                 small = not self.currency.is_zero(net) and abs(net) <= self.currency.rounding * 2
                 return 'currency' if small else 'price_difference'

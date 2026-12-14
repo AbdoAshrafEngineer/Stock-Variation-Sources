@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 20.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-14 20:11+0000\n"
-"PO-Revision-Date: 2026-12-14 20:11+0000\n"
+"POT-Creation-Date: 2026-12-14 20:35+0000\n"
+"PO-Revision-Date: 2026-12-14 20:35+0000\n"
 "Last-Translator: \n"
 "Language: ar\n"
 "Language-Team: \n"
@@ -28,6 +28,13 @@ msgid ""
 "Works on Community, Community with Odoo Mates accounting, and Enterprise.\n"
 "Read-only: the valuation and accrual logic stay standard Odoo.\n"
 msgstr ""
+
+#. module: account_stock_variation_sources
+#. odoo-python
+#: code:addons/account_stock_variation_sources/models/stock_variation_run.py
+#, python-format
+msgid "%s moved at an older cost, valued today at the current cost"
+msgstr "%s تحرّك بتكلفة أقدم، ويُقيَّم اليوم بالتكلفة الحالية"
 
 #. module: account_stock_variation_sources
 #. odoo-python
@@ -420,13 +427,6 @@ msgstr "حساب التقييم"
 #. module: account_stock_variation_sources
 msgid "Valuation recomputation"
 msgstr "إعادة احتساب التقييم"
-
-#. module: account_stock_variation_sources
-#. odoo-python
-#: code:addons/account_stock_variation_sources/models/stock_variation_run.py
-#, python-format
-msgid "Valuation recomputation of %s"
-msgstr "إعادة احتساب تقييم %s"
 
 #. module: account_stock_variation_sources
 msgid "Variation Account"
