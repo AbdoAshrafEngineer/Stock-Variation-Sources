@@ -370,17 +370,19 @@ class _SourceBuilder:
             landed_moves = landed_costs.account_move_id
             for cost in landed_costs:
                 for adjustment in cost.valuation_adjustment_lines.filtered('move_id'):
-                    landed_stock_move.setdefault((cost.account_move_id.id, adjustment.product_id.id), adjustment.move_id)
+                    landed_stock_move.setdefault((cost.account_move_id.id, adjustment.product_id.id), (adjustment.move_id, cost))
         exchange_journal = self.company.currency_exchange_journal_id
 
         for aml in amls:
             entry = aml.move_id
             key, origin_model, origin_id, origin_name = self._origin_of_aml(aml)
             product = aml.product_id
-            stock_move = landed_stock_move.get((entry.id, product.id))
+            description = aml.name or entry.display_name
+            stock_move, landed_cost = landed_stock_move.get((entry.id, product.id), (False, False))
             if stock_move and key.startswith('account.move.line,'):
                 # A landed cost belongs with the receipt it re-values: both change by the same amount.
                 key, origin_model, origin_id, origin_name = self._origin_of_move(stock_move)
+                description = self.env._("Landed cost %(cost)s on %(receipt)s", cost=landed_cost.name, receipt=stock_move.reference)
             if entry in accrual_moves and key.startswith('account.move.line,'):
                 order_line = self._match_accrual_line(aml, accrual_lines_by_move.get(entry))
                 if order_line:
@@ -391,7 +393,7 @@ class _SourceBuilder:
                 kind='journal_item', amount=-aml.balance, group_key=key, account=aml.account_id,
                 product_id=product.id, categ_id=product.categ_id.id,
                 date=aml.date,
-                description=aml.name or entry.display_name,
+                description=description,
                 quantity=aml.quantity if aml.product_id else 0.0,
                 move_line_id=aml.id, account_move_id=entry.id, partner_id=aml.partner_id.id,
                 origin_model=origin_model, origin_res_id=origin_id, origin_name=origin_name,

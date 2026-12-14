@@ -4,6 +4,12 @@ Odoo's **Inventory Valuation** report (*Accounting › Review › Inventory Valu
 between your stock and your books into **Accruals** and **Stock Variation**, but it doesn't show
 the documents behind them. This free add-on makes both sections clickable.
 
+[![Stock vs Books: the full cycle (4 min video)](docs/videos/stock-vs-books-full-cycle.jpg)](docs/videos/stock-vs-books-full-cycle.mp4)
+
+▶ **[Watch the 4-minute video](docs/videos/stock-vs-books-full-cycle.mp4)**: a month of transactions, how the gap
+builds up and gets lost in two totals, and how the add-on traces each difference back to its document
+(English captions: [`stock-vs-books-full-cycle.en.srt`](docs/videos/stock-vs-books-full-cycle.en.srt)).
+
 | Click | You get |
 |---|---|
 | **Bills to Receive**, **Billed Not Received**, **Invoices to be Issued**, **Invoiced Not Delivered** | The purchase or sales order lines behind the accrual |

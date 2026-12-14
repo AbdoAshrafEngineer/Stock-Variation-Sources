@@ -1,0 +1,116 @@
+1
+00:00:00,000 --> 00:00:06,000
+Stock versus books: how the gap builds up, gets lost, and is found.
+
+2
+00:00:06,000 --> 00:00:15,000
+Stock and books disagree by eight hundred fifty dollars. Where does it come from? Let's watch it build up.
+
+3
+00:00:15,000 --> 00:00:18,000
+December at Gulf Steel and Glass.
+
+4
+00:00:18,000 --> 00:00:23,500
+December second: glass received, but no bill yet. That's an accrual.
+
+5
+00:00:23,500 --> 00:00:29,000
+The third: bolts billed before they arrive. Another accrual.
+
+6
+00:00:29,000 --> 00:00:34,500
+The fourth: steel received and billed. They match. No gap.
+
+7
+00:00:34,500 --> 00:00:40,000
+The fifth: more steel received, not billed. Accrual again.
+
+8
+00:00:40,000 --> 00:00:45,500
+The sixth: steel delivered, but not invoiced yet.
+
+9
+00:00:45,500 --> 00:00:51,000
+The seventh: aluminium invoiced before it's delivered.
+
+10
+00:00:51,000 --> 00:00:56,500
+The eighth: November's receipt gets its bill. Last month's accrual reverses. Matched.
+
+11
+00:00:56,500 --> 00:01:02,000
+The ninth: the count finds three glass panels missing. That's variation.
+
+12
+00:01:02,000 --> 00:01:07,500
+The tenth: two panels are scrapped.
+
+13
+00:01:07,500 --> 00:01:13,000
+The eleventh: steel's standard cost goes up by five dollars.
+
+14
+00:01:13,000 --> 00:01:18,500
+The twelfth: a customer returns five boxes, with no credit note yet.
+
+15
+00:01:18,500 --> 00:01:24,000
+The thirteenth: freight added to the glass receipt. Both sides rise.
+
+16
+00:01:24,000 --> 00:01:29,500
+And the fifteenth: someone posts a write-down straight to the stock account.
+
+17
+00:01:29,500 --> 00:01:33,000
+Every chip lands in the same gap.
+
+18
+00:01:33,000 --> 00:01:45,000
+In the end, thirteen stories become two numbers: accruals, one hundred seventy-five, and stock variation, six hundred seventy-five. The reasons are lost.
+
+19
+00:01:45,000 --> 00:01:55,000
+Odoo's Inventory Valuation report shows exactly these two totals, but not what's behind them.
+
+20
+00:01:55,000 --> 00:02:09,000
+Accruals are open orders. With the add-on, each accrual type is clickable. Bills to Receive opens the two receipts still waiting for their bills.
+
+21
+00:02:09,000 --> 00:02:21,000
+Billed Not Received: the bolts. Invoices to be Issued: the steel delivery. Invoiced Not Delivered: the aluminium.
+
+22
+00:02:21,000 --> 00:02:34,000
+And the matched days? Sources of the same order cancel out: the glass receipt, its freight and its accrual, or the steel receipt and its bill.
+
+23
+00:02:34,000 --> 00:02:49,000
+Now click Stock Variation. Six causes appear, in plain words, each with its amount. And the unexplained line stays at zero, so nothing is missing.
+
+24
+00:02:49,000 --> 00:03:07,000
+Open them to see the documents: the delivery accrued at the new cost, the count, the scrap, the steel cost change, the return without a credit note, and the manual write-down.
+
+25
+00:03:07,000 --> 00:03:19,000
+Click one account to see only its sources. Here, the manual write-down. One click opens the entry itself, so you can question it before closing.
+
+26
+00:03:19,000 --> 00:03:28,000
+With periodic valuation, receipts and deliveries are only booked at closing, so they appear in the variation too.
+
+27
+00:03:28,000 --> 00:03:37,000
+So the month-end routine is simple: review, fix, then generate the closing entries.
+
+28
+00:03:37,000 --> 00:03:49,000
+Analyse it by pivot or graph, in English or Arabic, on Community, Odoo Mates or Enterprise. And it's read-only.
+
+29
+00:03:49,000 --> 00:03:57,000
+Stock Variation Sources. Free on the Odoo Apps Store.
+
